@@ -1,0 +1,6 @@
+/* Archivo CSS global para forzar el uso de Roboto en todo el sitio */
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap');
+
+body, h1, h2, h3, h4, h5, h6, label, caption, p, span, a, input, button, textarea {
+    font-family: 'Roboto', sans-serif !important;
+}

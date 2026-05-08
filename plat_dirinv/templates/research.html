@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-tint": "#456649",
+                        "secondary-fixed": "#d8e7d5",
+                        "on-background": "#1a1c1a",
+                        "tertiary": "#120007",
+                        "surface": "#faf9f5",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#bccbb9",
+                        "primary-container": "#03240d",
+                        "on-secondary-container": "#586658",
+                        "on-primary-container": "#6c8e6e",
+                        "inverse-on-surface": "#f1f1ed",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#abd0ac",
+                        "surface-container-low": "#f4f4f0",
+                        "surface-container": "#eeeeea",
+                        "inverse-surface": "#2f312e",
+                        "secondary": "#546254",
+                        "surface-variant": "#e3e3df",
+                        "on-tertiary-container": "#aa788b",
+                        "on-secondary-fixed": "#121e13",
+                        "surface-container-highest": "#e3e3df",
+                        "secondary-container": "#d5e4d2",
+                        "surface-dim": "#dadad6",
+                        "tertiary-fixed-dim": "#f1b7cb",
+                        "primary": "#000701",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-high": "#e8e8e4",
+                        "outline-variant": "#c2c8bf",
+                        "on-tertiary-fixed-variant": "#643a4b",
+                        "on-primary-fixed-variant": "#2e4e33",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#424841",
+                        "on-primary-fixed": "#01210a",
+                        "primary-fixed": "#c6ecc7",
+                        "primary-fixed-dim": "#abd0ac",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "outline": "#727971",
+                        "on-tertiary-fixed": "#320f1f",
+                        "background": "#faf9f5",
+                        "tertiary-container": "#351222",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffd9e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "max_width": "1280px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Roboto", "sans-serif"],
+                        "label-caps": ["Roboto", "sans-serif"],
+                        "h3": ["Roboto", "sans-serif"],
+                        "h2": ["Roboto", "sans-serif"],
+                        "caption": ["Roboto", "sans-serif"],
+                        "h1": ["Roboto", "sans-serif"],
+                        "body-lg": ["Roboto", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "h3": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "h2": ["36px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "caption": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #faf9f5;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+{% include 'navbar.html' %}
+<main class="pt-24 min-h-screen">
+<div class="max-w-screen-2xl mx-auto px-8 md:px-12 py-12">
+<header class="mb-12">
+<div class="flex items-center gap-3 mb-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant text-label-caps rounded-full">UNIDAD DE INVESTIGACIÓN</span>
+<span class="text-stone-400">/</span>
+<span class="text-stone-600 font-medium">Investigación Científica y Formativa</span>
+</div>
+<h1 class="font-h1 text-h1 text-primary-container mb-4 italic">Fomentando la Excelencia Académica</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-4xl">Gestión integral de grupos de investigación, semilleros y programas de formación continua para la comunidad universitaria de la UPEC.</p>
+</header>
+<div class="grid grid-cols-12 gap-8 mb-16">
+<div class="col-span-12 lg:col-span-9">
+<div class="bg-white border border-outline-variant p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 gap-4">
+<div>
+<h2 class="font-h2 text-h3 text-primary-container">Grupos de Investigación Activos</h2>
+<p class="text-caption text-secondary">Unidades de excelencia dedicadas a la producción científica regional.</p>
+</div>
+<button class="text-[#5D7F60] font-bold text-sm border-b-2 border-transparent hover:border-[#5D7F60] transition-all">Ver todos los grupos</button>
+</div>
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+<div class="flex items-center justify-between p-6 border border-stone-100 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<div class="flex gap-6 items-center">
+<div class="w-16 h-16 rounded bg-primary-fixed flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-3xl">biotech</span>
+</div>
+<div>
+<h4 class="font-bold text-lg text-primary-container">Biotecnología Aplicada al Agro</h4>
+<p class="text-sm text-stone-500">Director: Dr. Ricardo Méndez • 12 Investigadores</p>
+<div class="mt-2 flex gap-2">
+<span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase rounded border border-emerald-100">PEER REVIEWED</span>
+<span class="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold uppercase rounded border border-blue-100">CATEGORÍA A</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-stone-300">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-6 border border-stone-100 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<div class="flex gap-6 items-center">
+<div class="w-16 h-16 rounded bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-3xl">account_balance</span>
+</div>
+<div>
+<h4 class="font-bold text-lg text-primary-container">Desarrollo Territorial y Fronteras</h4>
+<p class="text-sm text-stone-500">Directora: Dra. Elena Paz • 8 Investigadores</p>
+<div class="mt-2 flex gap-2">
+<span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase rounded border border-emerald-100">PEER REVIEWED</span>
+<span class="px-2 py-0.5 bg-amber-50 text-amber-700 text-[10px] font-bold uppercase rounded border border-amber-100">EN EVALUACIÓN</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-stone-300">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-6 border border-stone-100 rounded-lg bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<div class="flex gap-6 items-center">
+<div class="w-16 h-16 rounded bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant shrink-0">
+<span class="material-symbols-outlined text-3xl">monitoring</span>
+</div>
+<div>
+<h4 class="font-bold text-lg text-primary-container">Innovación Tecnológica Industrial</h4>
+<p class="text-sm text-stone-500">Director: Ing. Mario Castro • 15 Investigadores</p>
+<div class="mt-2 flex gap-2">
+<span class="px-2 py-0.5 bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase rounded border border-emerald-100">PEER REVIEWED</span>
+<span class="px-2 py-0.5 bg-blue-50 text-blue-700 text-[10px] font-bold uppercase rounded border border-blue-100">CATEGORÍA B</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-stone-300">chevron_right</span>
+</div>
+<div class="flex items-center justify-center p-6 border-2 border-dashed border-stone-200 rounded-lg bg-surface-container-lowest hover:bg-stone-50 transition-colors group cursor-pointer">
+<div class="flex flex-col items-center text-stone-400 group-hover:text-emerald-700 transition-colors">
+<span class="material-symbols-outlined text-3xl mb-2">add_circle</span>
+<span class="text-sm font-bold">Inscribir Nuevo Grupo</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-3 space-y-8">
+<div class="bg-primary-container text-white p-8 rounded-xl relative overflow-hidden h-full flex flex-col justify-between">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-on-primary-container/20 rounded-full blur-3xl"></div>
+<div>
+<span class="material-symbols-outlined mb-4 text-4xl text-on-primary-container">campaign</span>
+<h3 class="text-2xl font-h2 mb-4">Convocatoria Investigativa 2024</h3>
+<p class="text-sm text-on-primary-container mb-6">Presenta tu proyecto para el ciclo de financiamiento institucional. Enfocado en sostenibilidad y tecnología.</p>
+<ul class="text-xs space-y-3 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Cierre: 15 de Noviembre</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Presupuesto: Hasta $12,000</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Modalidad: Multidisciplinario</li>
+</ul>
+</div>
+<button class="w-full bg-white text-primary-container py-3 rounded font-bold hover:bg-primary-fixed transition-colors">Postular Ahora</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-8 mb-16">
+<div class="col-span-12 lg:col-span-4">
+<div class="bg-stone-100 border border-stone-200 p-8 rounded-xl h-full">
+<h3 class="text-xl font-bold text-primary-container mb-6">Semilleros de Investigación</h3>
+<div class="space-y-6">
+<div class="group cursor-pointer">
+<p class="text-label-caps text-secondary mb-1">FACULTAD DE CIENCIAS AGRARIAS</p>
+<h4 class="font-bold group-hover:text-emerald-700 transition-colors">Semilla Verde: Hidroponía Urbana</h4>
+<div class="w-full h-1 bg-stone-200 mt-2">
+<div class="w-3/4 h-full bg-emerald-600"></div>
+</div>
+</div>
+<div class="group cursor-pointer">
+<p class="text-label-caps text-secondary mb-1">FACULTAD DE INGENIERÍA</p>
+<h4 class="font-bold group-hover:text-emerald-700 transition-colors">CyberSecurity Lab: UPEC Protegida</h4>
+<div class="w-full h-1 bg-stone-200 mt-2">
+<div class="w-1/2 h-full bg-emerald-600"></div>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-2 text-emerald-700 text-sm font-bold flex items-center justify-center gap-2 border border-emerald-700/20 rounded hover:bg-emerald-50 transition-colors">
+                            Ver todos los semilleros <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-8">
+<section>
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-h2 text-h2 text-primary-container">Formación para Investigadores</h2>
+<div class="h-0.5 bg-outline-variant flex-grow mx-8"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-all">
+<div class="h-32 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sophisticated academic desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLkjE8C1eTB74HQbj-oHkWBfJn5S_LzXeZy5KglANKLb88lJOrMAxPRtoPywQFEXhi87X-G-kCTamgB_fctP42EDemC3yhC5ojRWhTXONnku5A36uJAOP212tlDMk9GueXEzhVrvbgYRaRMgb62NooG8NAVkr4rHMfc8alzaKUxHgOV-NLNRpgRLrb5HL_ko8owExNrRvDgzKBjVpWVLCVQBJ2T4IwYeoTbM2CdpsmcXgDYwj154JP6zm3dpwJox9EJHUcsFR8T-k"/>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold px-2 py-1 rounded">TALLER</span>
+<span class="text-stone-400 text-[10px]">Cupos: 20</span>
+</div>
+<h4 class="text-md font-bold mb-2 line-clamp-2">Escritura Científica y Redacción de Artículos</h4>
+<button class="w-full mt-4 py-2 border border-[#5D7F60] text-[#5D7F60] text-sm font-bold rounded hover:bg-stone-50 transition-colors">Más Información</button>
+</div>
+</div>
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-all">
+<div class="h-32 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Data visualization screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEZOU8y_tYcS-0J5BshnTlgZ9XwKkjiyYmLmHiAzR2WHqNL5fEI84xrH4-8Ym8Wo3Pw1WeLLJ9ES9vh9ZpGvwCJYPkwJRiM1Xa_cQitzoobQX0dRRhp2cXf9l9SOA34Avrv1-0BATEaZw3bYn7fimZABekonLXnRBXl24tuzdXXAvt8Cf9QU8wmEnuSVCRxaKDP7_FovF02xEzS465HwjlJkrNDbXVaaxRICCZhVMQRWCcxbj3rh4XzhNwg86iuaVQFcG90iyENOA"/>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold px-2 py-1 rounded">DIPLOMADO</span>
+<span class="text-stone-400 text-[10px]">6 meses</span>
+</div>
+<h4 class="text-md font-bold mb-2 line-clamp-2">Gestión de Proyectos de Investigación I+D+i</h4>
+<button class="w-full mt-4 py-2 border border-[#5D7F60] text-[#5D7F60] text-sm font-bold rounded hover:bg-stone-50 transition-colors">Más Información</button>
+</div>
+</div>
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden hover:shadow-lg transition-all">
+<div class="h-32 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Researchers collaborating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1BrIq2EO7ICo5R5PBcvMrvN5soEHRzpULIt5kBfaNP7GM9ylW7pOjGqvBUxiQXJEZI-oiXOBzb2Yv0HxIYyTcARc7fZE4APQc8RarT9Wn8JVdiU4RUMosTIAZVGalyc3GLRNCJRuXUexwSMoagydnxp9mQkWPR3iH5ZcbZE5SOR-45SR6dkOjTxoWIbZNFmvOINENCGOk814ohsToZkWaxFy_8vM98b3kiheqJOu-xEFqMNJeX6Al-8mWLu4h5tPVMPH7x_Y-buc"/>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold px-2 py-1 rounded">MÓDULO</span>
+<span class="text-stone-400 text-[10px]">Institucional</span>
+</div>
+<h4 class="text-md font-bold mb-2 line-clamp-2">Ética y Bioética en la Investigación</h4>
+<button class="w-full mt-4 py-2 border border-[#5D7F60] text-[#5D7F60] text-sm font-bold rounded hover:bg-stone-50 transition-colors">Más Información</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</main>
+{% include 'footer.html' %}
+</body></html>

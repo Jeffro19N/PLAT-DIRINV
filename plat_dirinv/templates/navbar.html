@@ -1,0 +1,18 @@
+<nav class="bg-[#006633] border-b border-[#006633] shadow-sm sticky top-0 z-50">
+    <div class="flex items-center w-full px-8 py-3 max-w-screen-2xl mx-auto">
+        <!-- Logo -->
+        <a href="{% url 'home' %}" class="flex items-center hover:opacity-90 transition-opacity duration-200 cursor-pointer group flex-shrink-0">
+            <img src="https://upec.edu.ec/wp-content/uploads/elementor/thumbs/Logo_Principal-ralkdxwwqpf92usicbhhmi8nhirkosn4z9l4t7nyda.png" 
+                 alt="Logo UPEC" 
+                 class="h-20 w-auto group-hover:scale-105 transition-transform duration-200">
+        </a>
+        
+        <!-- Menú centrado automáticamente -->
+        <div class="hidden md:flex gap-4 lg:gap-6 mx-auto">
+            <a class="text-white font-medium font-sans text-sm lg:text-base antialiased hover:text-yellow-200 transition-all duration-200 active:scale-95 transform tracking-wide" href="{% url 'research' %}">Investigación Científica y Formativa</a>
+            <a class="text-white font-medium font-sans text-sm lg:text-base antialiased hover:text-yellow-200 transition-all duration-200 active:scale-95 transform tracking-wide" href="{% url 'projects' %}">Gestión de Proyectos</a>
+            <a class="text-white font-medium font-sans text-sm lg:text-base antialiased hover:text-yellow-200 transition-all duration-200 active:scale-95 transform tracking-wide" href="{% url 'production' %}">Producción Científica y Difusión Académica</a>
+            <a class="text-white font-medium font-sans text-sm lg:text-base antialiased hover:text-yellow-200 transition-all duration-200 active:scale-95 transform tracking-wide" href="{% url 'innovation' %}">Innovación y Transferencia</a>
+        </div>
+    </div>
+</nav>

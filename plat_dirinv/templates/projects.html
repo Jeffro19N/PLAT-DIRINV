@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Newsreader:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-tint": "#456649",
+                        "secondary-fixed": "#d8e7d5",
+                        "on-background": "#1a1c1a",
+                        "tertiary": "#120007",
+                        "surface": "#faf9f5",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#bccbb9",
+                        "primary-container": "#03240d",
+                        "on-secondary-container": "#586658",
+                        "on-primary-container": "#6c8e6e",
+                        "inverse-on-surface": "#f1f1ed",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#abd0ac",
+                        "surface-container-low": "#f4f4f0",
+                        "surface-container": "#eeeeea",
+                        "on-secondary-container": "#586658",
+                        "on-primary-container": "#6c8e6e",
+                        "inverse-surface": "#2f312e",
+                        "secondary": "#546254",
+                        "surface-variant": "#e3e3df",
+                        "on-tertiary-container": "#aa788b",
+                        "on-secondary-fixed": "#121e13",
+                        "surface-container-highest": "#e3e3df",
+                        "secondary-container": "#d5e4d2",
+                        "surface-dim": "#dadad6",
+                        "tertiary-fixed-dim": "#f1b7cb",
+                        "primary": "#000701",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-high": "#e8e8e4",
+                        "outline-variant": "#c2c8bf",
+                        "on-tertiary-fixed-variant": "#643a4b",
+                        "on-primary-fixed-variant": "#2e4e33",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#424841",
+                        "on-primary-fixed": "#01210a",
+                        "primary-fixed": "#c6ecc7",
+                        "primary-fixed-dim": "#abd0ac",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "outline": "#727971",
+                        "on-tertiary-fixed": "#320f1f",
+                        "background": "#faf9f5",
+                        "tertiary-container": "#351222",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffd9e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "max_width": "1280px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Roboto", "sans-serif"],
+                        "label-caps": ["Roboto", "sans-serif"],
+                        "h3": ["Roboto", "sans-serif"],
+                        "h2": ["Roboto", "sans-serif"],
+                        "caption": ["Roboto", "sans-serif"],
+                        "h1": ["Roboto", "sans-serif"],
+                        "body-lg": ["Roboto", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "h3": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "h2": ["36px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "caption": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }</style></head>
+<body class="bg-surface text-on-surface font-body-md antialiased" data-mode="connect">
+{% include 'navbar.html' %}
+<div class="flex min-h-screen">
+<!-- Side Navigation Bar REMOVED -->
+<!-- Main Content Canvas -->
+<main class="flex-1 p-md lg:p-lg">
+<div class="max-w-screen-2xl mx-auto space-y-lg">
+<!-- Hero Section: Project Management -->
+<section class="relative rounded-xl overflow-hidden bg-primary-container text-white p-lg md:p-xl min-h-[500px] flex flex-col justify-end">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-30" data-alt="Modern project management dashboard with charts, timelines, and team collaboration in a high-tech office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcGGL34YF_wlN0ZxIsIMGITrf00TiS3Yr3HBaif86p6q4tec38A5GQSKcmGN3Q17-JfXPIn6Ul7XZffNUOTTv5mIWJXEc2GD7nwMJiiiPCXkiISKwF6hFclQomdQzgeLxTqittxxKS6eKhmgSgKsCxPSZWOu6db3i73KWSbc6ctk2N6fdQqTqv3o8a6N83_6yccYQhVz3pHzNYz0A7AaVa_cmrjQZdu6uwCBYf7bAZH2f2FFJdxtM5QIH_gwUspw0POy1wJLs-dZI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl space-y-md">
+<span class="inline-block bg-on-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-caps font-label-caps">Gestión de Proyectos</span>
+<h1 class="font-h1 text-h1 md:text-6xl tracking-tight leading-tight">Sistema Integrado de Gestión de Proyectos UPEC</h1>
+<p class="font-body-lg text-body-lg md:text-xl text-stone-300">Plataforma completa para la planificación, ejecución y monitoreo de proyectos de investigación. Herramientas avanzadas para equipos multidisciplinarios y seguimiento en tiempo real.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-[#5D7F60] text-white px-8 py-3 rounded-lg font-bold hover:opacity-90 transition-all text-lg">Crear Nuevo Proyecto</button>
+<button class="border border-white/30 text-white px-8 py-3 rounded-lg font-bold hover:bg-white/10 transition-all text-lg">Ver Proyectos Activos</button>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Active Projects -->
+<section class="space-y-md">
+<div class="flex justify-between items-end">
+<div>
+<h2 class="font-h2 text-h2 text-primary">Proyectos Activos</h2>
+<p class="text-secondary font-body-md">Proyectos de investigación en ejecución con equipos multidisciplinarios</p>
+</div>
+</div>
+<div class="bento-grid">
+<!-- Project List -->
+<div class="col-span-12 lg:col-span-9 bg-white border border-outline-variant p-md lg:p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h3 text-h3">Proyectos en Desarrollo</h3>
+<span class="bg-primary-fixed text-on-primary-fixed px-4 py-2 rounded-full text-label-caps font-label-caps uppercase">8 Activos</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container border-b border-outline-variant">
+<tr>
+<th class="p-md font-label-caps text-label-caps text-secondary">Nombre del Proyecto</th>
+<th class="p-md font-label-caps text-label-caps text-secondary">Investigador Principal</th>
+<th class="p-md font-label-caps text-label-caps text-secondary">Fase Actual</th>
+<th class="p-md font-label-caps text-label-caps text-secondary">Progreso</th>
+<th class="p-md"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr>
+<td class="p-md font-body-md font-bold text-lg">Biotecnología para Conservación de Suelos Andinos</td>
+<td class="p-md text-caption font-caption">Dr. María González</td>
+<td class="p-md">
+<span class="bg-[#5D7F60]/10 text-[#5D7F60] px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Ejecución</span>
+</td>
+<td class="p-md">
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="bg-[#5D7F60] h-2 rounded-full" style="width: 75%"></div>
+</div>
+<span class="text-xs text-secondary mt-1">75%</span>
+</td>
+<td class="p-md text-right">
+<button class="text-[#5D7F60] hover:underline font-bold">Ver Detalles</button>
+</td>
+</tr>
+<tr>
+<td class="p-md font-body-md font-bold text-lg">Inteligencia Artificial para Predicción Climática</td>
+<td class="p-md text-caption font-caption">Ing. Carlos Rodríguez</td>
+<td class="p-md">
+<span class="bg-secondary-container text-secondary px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Planificación</span>
+</td>
+<td class="p-md">
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="bg-[#5D7F60] h-2 rounded-full" style="width: 30%"></div>
+</div>
+<span class="text-xs text-secondary mt-1">30%</span>
+</td>
+<td class="p-md text-right">
+<button class="text-[#5D7F60] hover:underline font-bold">Ver Detalles</button>
+</td>
+</tr>
+<tr>
+<td class="p-md font-body-md font-bold text-lg">Desarrollo de Materiales Compuestos Sostenibles</td>
+<td class="p-md text-caption font-caption">Dra. Ana López</td>
+<td class="p-md">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Evaluación</span>
+</td>
+<td class="p-md">
+<div class="w-full bg-gray-200 rounded-full h-2">
+<div class="bg-[#5D7F60] h-2 rounded-full" style="width: 90%"></div>
+</div>
+<span class="text-xs text-secondary mt-1">90%</span>
+</td>
+<td class="p-md text-right">
+<button class="text-[#5D7F60] hover:underline font-bold">Ver Detalles</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Project Tools -->
+<div class="col-span-12 lg:col-span-3 bg-tertiary-container text-white p-md lg:p-lg rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl lg:text-5xl mb-sm" style="font-variation-settings: 'FILL' 1;">engineering</span>
+<h3 class="font-h3 text-h3 mb-md">Herramientas de Gestión</h3>
+<p class="text-stone-300 font-body-md mb-md leading-relaxed">Acceda a herramientas especializadas para la gestión eficiente de proyectos de investigación y desarrollo.</p>
+</div>
+<ul class="space-y-md">
+<li class="flex items-center space-x-3 text-body-md hover:text-[#abd0ac] cursor-pointer transition-colors group">
+<span class="material-symbols-outlined text-xl">timeline</span>
+<span class="group-hover:translate-x-1 transition-transform">Cronogramas Interactivos</span>
+</li>
+<li class="flex items-center space-x-3 text-body-md hover:text-[#abd0ac] cursor-pointer transition-colors group">
+<span class="material-symbols-outlined text-xl">groups</span>
+<span class="group-hover:translate-x-1 transition-transform">Gestión de Equipos</span>
+</li>
+<li class="flex items-center space-x-3 text-body-md hover:text-[#abd0ac] cursor-pointer transition-colors group">
+<span class="material-symbols-outlined text-xl">analytics</span>
+<span class="group-hover:translate-x-1 transition-transform">Reportes de Avance</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Project Phases -->
+<section class="space-y-md">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-h2 text-h2 text-primary">Fases del Proyecto</h2>
+<p class="text-secondary font-body-md">Metodología estructurada para el desarrollo de proyectos de investigación</p>
+</div>
+<a class="text-[#5D7F60] font-bold hover:underline flex items-center text-lg" href="#">Ver Metodología Completa <span class="material-symbols-outlined ml-2">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<div class="group bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-[#5D7F60] transition-all hover:shadow-lg p-md">
+<div class="flex items-center justify-center w-16 h-16 bg-[#5D7F60]/10 rounded-full mb-md">
+<span class="material-symbols-outlined text-3xl text-[#5D7F60]">lightbulb</span>
+</div>
+<h4 class="font-h3 text-h3 text-xl leading-tight mb-md">Fase 1: Ideación</h4>
+<p class="font-body-md text-secondary leading-relaxed">Generación y evaluación inicial de ideas de investigación con análisis de viabilidad técnica y científica.</p>
+</div>
+<div class="group bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-[#5D7F60] transition-all hover:shadow-lg p-md">
+<div class="flex items-center justify-center w-16 h-16 bg-[#5D7F60]/10 rounded-full mb-md">
+<span class="material-symbols-outlined text-3xl text-[#5D7F60]">search</span>
+</div>
+<h4 class="font-h3 text-h3 text-xl leading-tight mb-md">Fase 2: Planificación</h4>
+<p class="font-body-md text-secondary leading-relaxed">Desarrollo del plan de trabajo, cronograma, presupuesto y formación del equipo multidisciplinario.</p>
+</div>
+<div class="group bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-[#5D7F60] transition-all hover:shadow-lg p-md">
+<div class="flex items-center justify-center w-16 h-16 bg-[#5D7F60]/10 rounded-full mb-md">
+<span class="material-symbols-outlined text-3xl text-[#5D7F60]">science</span>
+</div>
+<h4 class="font-h3 text-h3 text-xl leading-tight mb-md">Fase 3: Ejecución</h4>
+<p class="font-body-md text-secondary leading-relaxed">Implementación de la metodología de investigación con monitoreo continuo y ajustes según hallazgos.</p>
+</div>
+<div class="group bg-white rounded-xl overflow-hidden border border-outline-variant hover:border-[#5D7F60] transition-all hover:shadow-lg p-md">
+<div class="flex items-center justify-center w-16 h-16 bg-[#5D7F60]/10 rounded-full mb-md">
+<span class="material-symbols-outlined text-3xl text-[#5D7F60]">assessment</span>
+</div>
+<h4 class="font-h3 text-h3 text-xl leading-tight mb-md">Fase 4: Evaluación</h4>
+<p class="font-body-md text-secondary leading-relaxed">Análisis de resultados, validación de hipótesis y preparación de informes finales y publicaciones.</p>
+</div>
+</div>
+</section>
+<!-- Project Submission CTA -->
+<section class="bg-surface-container-high rounded-xl p-lg lg:p-xl flex flex-col lg:flex-row items-center gap-xl border border-outline-variant shadow-inner">
+<div class="lg:w-3/5 space-y-md">
+<h2 class="font-h2 text-h2 text-primary md:text-5xl">Convocatorias de Proyectos</h2>
+<p class="text-body-lg text-secondary leading-relaxed">Participa en las convocatorias abiertas para proyectos de investigación. Contamos con fondos concursables y apoyo técnico especializado para investigadores emergentes y consolidados.</p>
+<div class="flex flex-wrap gap-md pt-md">
+<div class="bg-white/50 p-4 rounded-lg flex items-center justify-center">
+<span class="text-2xl font-bold text-[#5D7F60]">2024-01</span>
+<p class="text-sm text-secondary mt-1">Convocatoria Regular</p>
+</div>
+<div class="bg-white/50 p-4 rounded-lg flex items-center justify-center">
+<span class="text-2xl font-bold text-[#5D7F60]">2024-02</span>
+<p class="text-sm text-secondary mt-1">Proyectos Jóvenes Investigadores</p>
+</div>
+<div class="bg-white/50 p-4 rounded-lg flex items-center justify-center">
+<span class="text-2xl font-bold text-[#5D7F60]">2024-03</span>
+<p class="text-sm text-secondary mt-1">Colaboración Interinstitucional</p>
+</div>
+</div>
+</div>
+<div class="lg:w-2/5 w-full">
+<div class="bg-white p-lg rounded-xl shadow-lg border border-outline-variant space-y-md">
+<div class="flex items-center space-x-3 text-[#5D7F60]">
+<span class="material-symbols-outlined text-3xl">edit_document</span>
+<h4 class="font-bold text-xl">Presentar Propuesta</h4>
+</div>
+<p class="text-sm text-secondary">Complete el formulario para iniciar el proceso de evaluación de su proyecto de investigación.</p>
+<div class="space-y-md">
+<div>
+<label class="block text-xs font-bold text-secondary uppercase tracking-wider mb-2">Tipo de Proyecto</label>
+<select class="w-full border-outline-variant rounded-lg bg-surface font-body-md py-3 px-4 focus:ring-[#5D7F60] focus:border-[#5D7F60]">
+<option>Investigación Básica</option>
+<option>Investigación Aplicada</option>
+<option>Desarrollo Tecnológico</option>
+<option>Innovación y Transferencia</option>
+</select>
+</div>
+<div>
+<label class="block text-xs font-bold text-secondary uppercase tracking-wider mb-2">Investigador Principal</label>
+<input class="w-full border-outline-variant rounded-lg bg-surface font-body-md py-3 px-4 focus:ring-[#5D7F60] focus:border-[#5D7F60]" placeholder="Nombre completo" type="text"/>
+</div>
+<button class="w-full bg-[#5D7F60] text-white py-4 rounded-lg font-bold hover:opacity-90 transition-all text-lg shadow-md">Iniciar Propuesta</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+{% include 'footer.html' %}
+</body></html>

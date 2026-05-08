@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Producción Científica - Investigación UPEC</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "surface-tint": "#456649",
+                        "secondary-fixed": "#d8e7d5",
+                        "on-background": "#1a1c1a",
+                        "tertiary": "#120007",
+                        "surface": "#faf9f5",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#bccbb9",
+                        "primary-container": "#03240d",
+                        "on-secondary-fixed-variant": "#3d4a3d",
+                        "inverse-on-surface": "#f1f1ed",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#abd0ac",
+                        "surface-container-low": "#f4f4f0",
+                        "surface-container": "#eeeeea",
+                        "on-secondary-container": "#586658",
+                        "on-primary-container": "#6c8e6e",
+                        "inverse-surface": "#2f312e",
+                        "secondary": "#546254",
+                        "surface-variant": "#e3e3df",
+                        "on-tertiary-container": "#aa788b",
+                        "on-secondary-fixed": "#121e13",
+                        "surface-container-highest": "#e3e3df",
+                        "secondary-container": "#d5e4d2",
+                        "surface-dim": "#dadad6",
+                        "tertiary-fixed-dim": "#f1b7cb",
+                        "primary": "#000701",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1a1c1a",
+                        "surface-container-high": "#e8e8e4",
+                        "outline-variant": "#c2c8bf",
+                        "on-tertiary-fixed-variant": "#643a4b",
+                        "on-primary-fixed-variant": "#2e4e33",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#424841",
+                        "on-primary-fixed": "#01210a",
+                        "primary-fixed": "#c6ecc7",
+                        "primary-fixed-dim": "#abd0ac",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "outline": "#727971",
+                        "on-tertiary-fixed": "#320f1f",
+                        "background": "#faf9f5",
+                        "tertiary-container": "#351222",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffd9e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "max_width": "1280px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Roboto", "sans-serif"],
+                        "label-caps": ["Roboto", "sans-serif"],
+                        "h3": ["Roboto", "sans-serif"],
+                        "h2": ["Roboto", "sans-serif"],
+                        "caption": ["Roboto", "sans-serif"],
+                        "h1": ["Roboto", "sans-serif"],
+                        "body-lg": ["Roboto", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "h3": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "h2": ["36px", {"lineHeight": "1.25", "fontWeight": "600"}],
+                        "caption": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background antialiased">
+{% include 'navbar.html' %}
+<main class="pt-8 px-8 md:px-12 pb-24 max-w-screen-2xl mx-auto">
+<header class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="font-h1 text-h1 text-primary mb-2">Producción Científica</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                        Plataforma centralizada para la consulta, difusión y gestión de la producción intelectual de la Universidad Politécnica Estatal del Carchi.
+                    </p>
+</div>
+<div class="flex gap-4">
+</div>
+</div>
+</header>
+<div class="grid grid-cols-12 gap-gutter mb-lg">
+<!-- Featured Repositories -->
+<div class="col-span-12 lg:col-span-4 bg-white border border-outline-variant p-md rounded-xl hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-secondary-fixed text-on-secondary-fixed-variant rounded-lg">
+<span class="material-symbols-outlined">article</span>
+</span>
+<span class="text-label-caps font-label-caps text-on-secondary-container bg-secondary-container px-2 py-1 rounded">REVISTA SATHIRI</span>
+</div>
+<h3 class="font-h3 text-h3 mb-2">Artículos Recientes</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Explora los últimos hallazgos científicos publicados en nuestra revista indexada.</p>
+<!-- Enlace al catálogo de revistas -->
+<a class="text-[#5D7F60] font-bold flex items-center gap-2 hover:gap-4 transition-all" href="https://revistasdigitales.upec.edu.ec/index.php/index/index" target="_blank" rel="noopener noreferrer">
+                    Ver Catálogo <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-white border border-outline-variant p-md rounded-xl hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-primary-fixed text-on-primary-fixed-variant rounded-lg">
+<span class="material-symbols-outlined">book</span>
+</span>
+<span class="text-label-caps font-label-caps text-on-primary-container bg-primary-fixed px-2 py-1 rounded">EDITORIAL UPEC</span>
+</div>
+<h3 class="font-h3 text-h3 mb-2">Tesis y Proyectos de Integración Curricular</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Accede al repositorio completo de trabajos de titulación.</p>
+<!-- Enlace al repositorio -->
+<a class="text-[#5D7F60] font-bold flex items-center gap-2 hover:gap-4 transition-all" href="https://repositorio.upec.edu.ec/home" target="_blank" rel="noopener noreferrer">
+                    Ir al Repositorio <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-white border border-outline-variant p-md rounded-xl hover:shadow-lg transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<span class="p-2 bg-primary-fixed text-on-primary-fixed-variant rounded-lg">
+<span class="material-symbols-outlined">book</span>
+</span>
+<span class="text-label-caps font-label-caps text-on-primary-container bg-primary-fixed px-2 py-1 rounded">EDITORIAL UPEC</span>
+</div>
+<h3 class="font-h3 text-h3 mb-2">Libros</h3>
+<p class="text-body-md text-on-surface-variant mb-6">Accede al repositorio completo de literatura académica.</p>
+<!-- Enlace al repositorio -->
+<a class="text-[#5D7F60] font-bold flex items-center gap-2 hover:gap-4 transition-all" href="https://www.publicacionesupec.org/index.php/carchi/catalog" target="_blank" rel="noopener noreferrer">
+                    Ir al Repositorio <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Fila: MÉTRICAS DE IMPACTO (izquierda) + PRÓXIMOS EVENTOS (derecha) - Cada uno ocupa la mitad -->
+<div class="col-span-12 grid grid-cols-1 lg:grid-cols-2 gap-gutter mb-lg">
+    
+    <!-- MÉTRICAS DE IMPACTO (mitad izquierda) - Versión profesional y centralizada -->
+    <div class="rounded-xl overflow-hidden flex flex-col shadow-xl ring-1 ring-primary/20 bg-gradient-to-br from-white to-surface-container-high transition-all duration-300 hover:shadow-2xl">
+        <div class="p-5 pb-3">
+            <!-- Encabezado con badge -->
+            <div class="flex items-center justify-between mb-4">
+                <span class="text-label-caps font-label-caps bg-primary text-white px-4 py-1.5 rounded-full flex items-center gap-1 shadow-md">
+                    <span class="material-symbols-outlined text-[16px]">bar_chart</span> MÉTRICAS DE IMPACTO
+                </span>
+                <span class="relative flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-green-600"></span>
+                </span>
+            </div>
+
+            <!-- Indicadores principales -->
+            <div class="grid grid-cols-2 gap-5 mb-5">
+                <div class="bg-white/80 backdrop-blur-sm p-3 rounded-2xl shadow-md border border-primary/20 text-center">
+                    <div class="text-5xl font-black text-primary mb-1">1,248</div>
+                    <div class="text-[11px] font-bold uppercase tracking-wide text-on-surface-variant">Citas Totales</div>
+                    <div class="h-1.5 bg-gray-200 mt-2 rounded-full overflow-hidden">
+                        <div class="w-[78%] h-full bg-primary rounded-full shadow-sm"></div>
+                    </div>
+                    <p class="text-[10px] text-primary font-bold mt-1">↑ 18% vs año anterior</p>
+                </div>
+                <div class="bg-white/80 backdrop-blur-sm p-3 rounded-2xl shadow-md border border-primary/20 text-center">
+                    <div class="text-5xl font-black text-primary mb-1">315</div>
+                    <div class="text-[11px] font-bold uppercase tracking-wide text-on-surface-variant">Autores Activos</div>
+                    <div class="h-1.5 bg-gray-200 mt-2 rounded-full overflow-hidden">
+                        <div class="w-[68%] h-full bg-primary rounded-full shadow-sm"></div>
+                    </div>
+                    <p class="text-[10px] text-primary font-bold mt-1">+35 nuevos en 2024</p>
+                </div>
+            </div>
+
+            <!-- Tarjeta de resumen de impacto -->
+            <div class="bg-primary-container/30 rounded-xl p-3 border border-primary/40 backdrop-blur-sm mt-2">
+                <div class="flex justify-between items-center text-sm font-bold mb-2">
+                    <span>📊 Índice h5 (Google Scholar)</span>
+                    <span class="text-primary text-2xl font-black">32</span>
+                </div>
+                <div class="flex justify-between items-center text-sm mb-2">
+                    <span>🌍 Factor de impacto normalizado (FWCI)</span>
+                    <span class="font-mono font-black bg-primary/20 px-2 py-0.5 rounded-full">2.8</span>
+                </div>
+                <div class="flex justify-between items-center text-sm mb-2">
+                    <span>🔓 Documentos en acceso abierto</span>
+                    <span class="font-bold text-green-800 bg-white/60 px-2 py-0.5 rounded-full">89%</span>
+                </div>
+                <div class="text-[11px] font-medium text-center border-t border-primary/20 pt-2 mt-1">
+                    percentil Scopus: Q2 · CiteScore 4.2
+                </div>
+            </div>
+
+            <p class="text-xs italic text-on-surface-variant mt-4 text-center font-semibold bg-white/50 py-1.5 rounded-full shadow-inner">
+                “El conocimiento solo es valioso si se comparte y genera impacto.”
+            </p>
+        </div>
+        <div class="h-24 relative mt-1">
+            <img alt="Impact Metrics Visual" class="absolute inset-0 w-full h-full object-cover opacity-85" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYJWYQuNoZH-y6t0YuNs6iv_hO1EWOwavgNiK7xkgr67DafynikNlHRps2Q91ZVR_yM7mtNXW_raABx-NG5IRnAu_c1y8O7kymaAE8GYUCv8zRJ7bND58rB4whMrXQENLxnyFHDTOHXMAgJLRw5TynxyxXHj4qPQfAO_EyZR2Op9P4jaDDdTfyuCezJOJwDZbpp7zMxOikTtdZFiaM_gb4yI8rl-m_xeRl03JHXetcFsT6QTgxZ_96YzMS-v1J71ytjiaaa-6OiTE"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent opacity-70"></div>
+        </div>
+    </div>
+
+    <!-- PRÓXIMOS EVENTOS (mitad derecha) - Versión con mayor realce y protagonismo -->
+    <div class="bg-gradient-to-br from-surface-container-high to-surface-container rounded-xl overflow-hidden shadow-lg border-l-8 border-[#5D7F60] transition-all hover:shadow-xl">
+        <div class="p-5">
+            <div class="flex justify-between items-center mb-4">
+                <h4 class="font-h3 text-2xl flex items-center gap-2 text-primary font-bold">
+                    <span class="material-symbols-outlined text-3xl bg-primary/10 p-1.5 rounded-full">event_upcoming</span> Agenda Estratégica
+                </h4>
+                <span class="bg-primary text-white text-[10px] px-3 py-1.5 rounded-full font-bold shadow-sm">+ 4 eventos</span>
+            </div>
+            <p class="text-sm text-on-surface-variant mb-5 font-medium flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px]">info</span> Actividades científicas y formación en impacto
+            </p>
+            <ul class="space-y-4">
+                <li class="flex gap-4 items-start bg-white/60 p-3 rounded-xl shadow-sm hover:bg-white transition-all">
+                    <div class="flex flex-col items-center bg-primary text-white p-2 rounded-xl min-w-[60px] shadow-md">
+                        <span class="text-caption font-bold">OCT</span>
+                        <span class="text-2xl font-black leading-5">24</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-on-surface text-base">Congreso Internacional de Ciencia e Impacto</p>
+                        <p class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">location_on</span> Auditorio Principal · Transmisión virtual</p>
+                        <div class="flex gap-2 mt-1"><span class="bg-secondary-fixed text-[10px] px-2 py-0.5 rounded-full font-bold">Keynote: métricas alternativas</span></div>
+                    </div>
+                </li>
+                <li class="flex gap-4 items-start bg-white/60 p-3 rounded-xl shadow-sm hover:bg-white transition-all">
+                    <div class="flex flex-col items-center bg-tertiary-container text-white p-2 rounded-xl min-w-[60px] shadow-md">
+                        <span class="text-caption font-bold">NOV</span>
+                        <span class="text-2xl font-black leading-5">12</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-on-surface text-base">Workshop: Herramientas Avanzadas de Impacto</p>
+                        <p class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">computer</span> Sala de Investigadores · Cupos limitados</p>
+                        <div class="flex mt-1"><span class="bg-primary-fixed text-primary-fixed-variant text-[10px] px-2 py-0.5 rounded-full font-bold">Altmetrics · Scopus API</span></div>
+                    </div>
+                </li>
+                <li class="flex gap-4 items-start bg-white/60 p-3 rounded-xl shadow-sm hover:bg-white transition-all">
+                    <div class="flex flex-col items-center bg-secondary text-white p-2 rounded-xl min-w-[60px] shadow-md">
+                        <span class="text-caption font-bold">DIC</span>
+                        <span class="text-2xl font-black leading-5">5</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-bold text-on-surface text-base">Feria de Libros UPEC + Presentación de Tesis</p>
+                        <p class="text-xs text-on-surface-variant">Lanzamiento de 9 monografías y tesis destacadas 2025.</p>
+                    </div>
+                </li>
+            </ul>
+            <button class="w-full mt-6 py-3 bg-[#5D7F60] text-white rounded-xl font-bold hover:bg-[#426545] transition-all shadow-md flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined">calendar_month</span> VER CALENDARIO COMPLETO
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- FILA COMPLETA: GUÍAS DE PUBLICACIÓN (ocupa todo el ancho) Versión profesional y destacada -->
+<div class="col-span-12 mb-lg">
+    <div class="bg-primary-container rounded-2xl text-on-primary-container shadow-xl overflow-hidden">
+        <div class="p-6 md:p-8">
+            <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4 mb-6">
+                <div>
+                    <h4 class="font-h3 text-2xl md:text-3xl text-white flex items-center gap-3">
+                        <span class="material-symbols-outlined text-4xl bg-white/20 p-2 rounded-full">menu_book</span> 
+                        Guías de Publicación y Métricas
+                    </h4>
+                    <p class="text-caption opacity-90 max-w-2xl mt-2">Estándares internacionales para indexación en bases de datos de alto impacto (Scopus, WoS, Latindex) y estrategias para aumentar la visibilidad científica.</p>
+                </div>
+                <div class="flex gap-2 text-white text-xs bg-black/30 px-4 py-2 rounded-full items-center">
+                    <span class="material-symbols-outlined text-[18px]">trending_up</span> CiteScore 2024: 4.2 · Percentil SJR: Q2
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="flex items-center gap-3 p-3 bg-white/10 rounded-xl border border-white/20 hover:bg-white/20 transition-all group cursor-pointer">
+                    <span class="material-symbols-outlined text-white/80 group-hover:text-white">download</span>
+                    <span class="text-sm font-medium text-white">Manual APA 7ma + Métricas</span>
+                    <span class="ml-auto text-[10px] bg-green-500/80 text-white px-1.5 py-0.5 rounded-full">NUEVO</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white/10 rounded-xl border border-white/20 hover:bg-white/20 transition-all cursor-pointer">
+                    <span class="material-symbols-outlined text-white/80">verified</span>
+                    <span class="text-sm font-medium text-white">Criterios éticos SATHIRI (DOAJ)</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white/10 rounded-xl border border-white/20 hover:bg-white/20 transition-all cursor-pointer">
+                    <span class="material-symbols-outlined text-white/80">insights</span>
+                    <span class="text-sm font-medium text-white">Guía de indicadores: CiteScore, SJR, h-index</span>
+                </div>
+                <div class="flex items-center gap-3 p-3 bg-white/10 rounded-xl border border-white/20 hover:bg-white/20 transition-all cursor-pointer">
+                    <span class="material-symbols-outlined text-white/80">analytics</span>
+                    <span class="text-sm font-medium text-white">Políticas de Acceso Abierto & Altmetrics</span>
+                </div>
+            </div>
+            
+            <div class="mt-6 flex justify-center md:justify-end">
+                <button class="bg-white text-primary-container font-bold px-6 py-2.5 rounded-full shadow-md hover:scale-105 transition-all flex items-center gap-2">
+                    Descargar plantillas de impacto <span class="material-symbols-outlined text-[18px]">description</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+</main>
+{% include 'footer.html' %}
+</body></html>
